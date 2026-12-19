@@ -1,46 +1,6 @@
 {
-  "last_synced": "2026-12-18T10:04:42Z",
+  "last_synced": "2026-12-19T09:42:40Z",
   "jobs": [
-    {
-      "job_id": "4492134351",
-      "title": "Python Developer",
-      "company": "TOCUMULUS",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/python-developer-at-tocumulus-4492134351",
-      "date_posted": "4 weeks ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4496696971",
-      "title": "Python Backend Developer",
-      "company": "Kavi India",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/python-backend-developer-at-kavi-india-4496696971",
-      "date_posted": "1 month ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4495195672",
-      "title": "Pytho Back-end Developer",
-      "company": "Kavi India",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/pytho-back-end-developer-at-kavi-india-4495195672",
-      "date_posted": "2 weeks ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4502000336",
-      "title": "Python Developer",
-      "company": "TalentRabbit",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/python-developer-at-talentrabbit-4502000336",
-      "date_posted": "19 hours ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
     {
       "job_id": "4499687820",
       "title": "Python Developer",
@@ -49,7 +9,7 @@
       "link": "https://in.linkedin.com/jobs/view/python-developer-at-viraaj-hr-solutions-private-limited-4499687820",
       "date_posted": "1 week ago",
       "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
       "job_id": "4484770473",
@@ -59,7 +19,7 @@
       "link": "https://in.linkedin.com/jobs/view/trendlyne-backend-engineer-python-at-trendlyne-com-4484770473",
       "date_posted": "1 month ago",
       "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
       "job_id": "4496456554",
@@ -69,7 +29,7 @@
       "link": "https://in.linkedin.com/jobs/view/software-engineer-python-developer-at-harman-india-4496456554",
       "date_posted": "1 week ago",
       "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
       "job_id": "4497517336",
@@ -77,9 +37,29 @@
       "company": "ADA",
       "location": "Bengaluru, Karnataka, India",
       "link": "https://in.linkedin.com/jobs/view/python-developer-at-ada-4497517336",
-      "date_posted": "1 week ago",
+      "date_posted": "2 weeks ago",
       "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4500988936",
+      "title": "Backend Developer (Python and Django)",
+      "company": "Ditto Insurance",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/backend-developer-python-and-django-at-ditto-insurance-4500988936",
+      "date_posted": "4 days ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4496214882",
+      "title": "Python Software Engineer",
+      "company": "Glencore",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/python-software-engineer-at-glencore-4496214882",
+      "date_posted": "3 days ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
       "job_id": "4495470233",
@@ -89,17 +69,17 @@
       "link": "https://in.linkedin.com/jobs/view/sde-1-full-stack-developer-4495470233",
       "date_posted": "2 weeks ago",
       "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
-      "job_id": "4489459397",
-      "title": "Software Engineer-IC1",
-      "company": "NESCODE",
+      "job_id": "4469298376",
+      "title": "Software Development Engineer - I (Integrations)",
+      "company": "Botsync",
       "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/software-engineer-ic1-at-nescode-4489459397",
-      "date_posted": "1 month ago",
+      "link": "https://in.linkedin.com/jobs/view/software-development-engineer-i-integrations-at-botsync-4469298376",
+      "date_posted": "3 months ago",
       "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
       "job_id": "4502004129",
@@ -107,139 +87,29 @@
       "company": "TalentRabbit",
       "location": "Bengaluru, Karnataka, India",
       "link": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4502004129",
-      "date_posted": "19 hours ago",
+      "date_posted": "1 day ago",
       "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
-      "job_id": "4503741938",
-      "title": "SDE2",
-      "company": "HuntingCube",
-      "location": "Bengaluru East, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/sde2-at-huntingcube-4503741938",
-      "date_posted": "15 hours ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4306129257",
-      "title": "Python Developer",
-      "company": "91social",
+      "job_id": "4493872168",
+      "title": "Software Developer",
+      "company": "Cyient",
       "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/python-developer-at-91social-4306129257",
-      "date_posted": "1 year ago",
+      "link": "https://in.linkedin.com/jobs/view/software-developer-at-cyient-4493872168",
+      "date_posted": "22 hours ago",
       "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
-      "job_id": "4496214882",
-      "title": "Python Software Engineer",
-      "company": "Glencore",
+      "job_id": "4501689747",
+      "title": "Associate Software Engineer",
+      "company": "TalentRabbit",
       "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/python-software-engineer-at-glencore-4496214882",
-      "date_posted": "2 days ago",
+      "link": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4501689747",
+      "date_posted": "1 day ago",
       "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4471219726",
-      "title": "Python Developer",
-      "company": "Idea Nuggets",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/python-developer-at-idea-nuggets-4471219726",
-      "date_posted": "2 months ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4483064020",
-      "title": "Full-stack Engineer",
-      "company": "Mako IT Lab",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-mako-it-lab-4483064020",
-      "date_posted": "1 month ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4486909729",
-      "title": "Reactivate Your Career Program – Python Developer",
-      "company": "Citi",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/reactivate-your-career-program%E2%80%AF%E2%80%93-python-developer-at-citi-4486909729",
-      "date_posted": "2 weeks ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4288486888",
-      "title": "Python Developer – GenAI/NLP Integration",
-      "company": "Gramener",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/python-developer-%E2%80%93-genai-nlp-integration-at-gramener-4288486888",
-      "date_posted": "1 year ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4492159342",
-      "title": "AI Backend Engineer",
-      "company": "Entropik",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/ai-backend-engineer-at-entropik-4492159342",
-      "date_posted": "4 weeks ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4474684488",
-      "title": "Software Engineer",
-      "company": "Mako IT Lab",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/software-engineer-at-mako-it-lab-4474684488",
-      "date_posted": "2 months ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4441382853",
-      "title": "Backend Developer -Python",
-      "company": "JUARA IT SOLUTIONS",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/backend-developer-python-at-juara-it-solutions-4441382853",
-      "date_posted": "5 months ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4486908734",
-      "title": "Python Developer Assistant Vice President",
-      "company": "Citi",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/python-developer-assistant-vice-president-at-citi-4486908734",
-      "date_posted": "2 weeks ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4497644278",
-      "title": "Backend Python Developer",
-      "company": "izmo ltd",
-      "location": "Bengaluru South, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/backend-python-developer-at-izmo-ltd-4497644278",
-      "date_posted": "2 weeks ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4497422229",
-      "title": "Software Engineer",
-      "company": "BHIVE Workspace",
-      "location": "Greater Bengaluru Area",
-      "link": "https://in.linkedin.com/jobs/view/software-engineer-at-bhive-workspace-4497422229",
-      "date_posted": "1 week ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
       "job_id": "4448817577",
@@ -249,267 +119,7 @@
       "link": "https://in.linkedin.com/jobs/view/backend-engineer-python-at-bahwan-cybertek-4448817577",
       "date_posted": "4 months ago",
       "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4306132116",
-      "title": "Python /Django Developer",
-      "company": "Levelup11",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/python-django-developer-at-levelup11-4306132116",
-      "date_posted": "1 year ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4439046037",
-      "title": "Software Engineer - Backend",
-      "company": "Uplabh",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/software-engineer-backend-at-uplabh-4439046037",
-      "date_posted": "5 months ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4290659687",
-      "title": "Backend Developer",
-      "company": "Quoqo",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/backend-developer-at-quoqo-4290659687",
-      "date_posted": "1 year ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4480335109",
-      "title": "Python Developer",
-      "company": "Allime Tech Solutions",
-      "location": "Bangalore Urban, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/python-developer-at-allime-tech-solutions-4480335109",
-      "date_posted": "2 months ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4502006573",
-      "title": "DE-Cloud API Integration Engineer-GDSN02",
-      "company": "EY",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/de-cloud-api-integration-engineer-gdsn02-at-ey-4502006573",
-      "date_posted": "15 hours ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4497374902",
-      "title": "Full Stack Developer",
-      "company": "Kumaran Systems",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/full-stack-developer-at-kumaran-systems-4497374902",
-      "date_posted": "2 weeks ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4502093524",
-      "title": "Back End Developer",
-      "company": "HappieHire",
-      "location": "Greater Bengaluru Area",
-      "link": "https://in.linkedin.com/jobs/view/back-end-developer-at-happiehire-4502093524",
-      "date_posted": "1 hour ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4495093580",
-      "title": "AI Application Developer",
-      "company": "Foodhub",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/ai-application-developer-at-foodhub-4495093580",
-      "date_posted": "2 weeks ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4489429163",
-      "title": "Python Full Stack Developer",
-      "company": "Compunet Connections",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/python-full-stack-developer-at-compunet-connections-4489429163",
-      "date_posted": "1 month ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4240911586",
-      "title": "Polyglot Developer",
-      "company": "Sedin Technologies",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/polyglot-developer-at-sedin-technologies-4240911586",
-      "date_posted": "1 year ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4306125300",
-      "title": "Python",
-      "company": "Detect Technologies",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/python-at-detect-technologies-4306125300",
-      "date_posted": "1 year ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4448194055",
-      "title": "AI Engineer 2",
-      "company": "Tailored AI",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/ai-engineer-2-at-tailored-ai-4448194055",
-      "date_posted": "4 months ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4499088500",
-      "title": "Back End Developer",
-      "company": "Recro",
-      "location": "Bangalore Urban, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/back-end-developer-at-recro-4499088500",
-      "date_posted": "1 week ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4474146384",
-      "title": "Backend Developer",
-      "company": "Comviva",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/backend-developer-at-comviva-4474146384",
-      "date_posted": "2 months ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4417747246",
-      "title": "AI Software Engineer (DevOps) - Bangalore, India",
-      "company": "Zimperium",
-      "location": "Bengaluru East, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/ai-software-engineer-devops-bangalore-india-at-zimperium-4417747246",
-      "date_posted": "7 months ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4487745822",
-      "title": "Python + AWS Cloud Native Engineer",
-      "company": "Visionet Systems Inc.",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/python-%2B-aws-cloud-native-engineer-at-visionet-systems-inc-4487745822",
-      "date_posted": "1 month ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4462196751",
-      "title": "Custom Software Engineer",
-      "company": "Accenture in India",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4462196751",
-      "date_posted": "2 months ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4501770001",
-      "title": "Software Engineer",
-      "company": "Cisco",
-      "location": "Greater Chennai Area",
-      "link": "https://in.linkedin.com/jobs/view/software-engineer-at-cisco-4501770001",
-      "date_posted": "5 days ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4499971771",
-      "title": "Python/AWS Engineers",
-      "company": "algoleap",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/python-aws-engineers-at-algoleap-4499971771",
-      "date_posted": "3 days ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4485352158",
-      "title": "Software Engineer - AI Platform",
-      "company": "DHL",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/software-engineer-ai-platform-at-dhl-4485352158",
-      "date_posted": "1 month ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4457080960",
-      "title": "Custom Software Engineer",
-      "company": "Accenture in India",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4457080960",
-      "date_posted": "2 months ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4477157897",
-      "title": "Devops Engineer",
-      "company": "Larsen & Toubro",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/devops-engineer-at-larsen-toubro-4477157897",
-      "date_posted": "2 months ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4497197975",
-      "title": "Associate Engineer",
-      "company": "Qualcomm",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/associate-engineer-at-qualcomm-4497197975",
-      "date_posted": "2 weeks ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4502064443",
-      "title": "AI/ML Computational Science Analyst",
-      "company": "Accenture in India",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/ai-ml-computational-science-analyst-at-accenture-in-india-4502064443",
-      "date_posted": "4 hours ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4500247775",
-      "title": "Software Engineer 1",
-      "company": "Abnormal AI",
-      "location": "Bengaluru East, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/software-engineer-1-at-abnormal-ai-4500247775",
-      "date_posted": "1 week ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4501689747",
-      "title": "Associate Software Engineer",
-      "company": "TalentRabbit",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/associate-software-engineer-at-talentrabbit-4501689747",
-      "date_posted": "20 hours ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
       "job_id": "4474851008",
@@ -517,9 +127,9 @@
       "company": "NTT DATA, Inc.",
       "location": "Chennai, Tamil Nadu, India",
       "link": "https://in.linkedin.com/jobs/view/associate-engineer-ai-services-at-ntt-data-inc-4474851008",
-      "date_posted": "5 days ago",
+      "date_posted": "6 days ago",
       "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
       "job_id": "4490387961",
@@ -529,37 +139,7 @@
       "link": "https://in.linkedin.com/jobs/view/ai-automation-solutions-developer-at-fujitsu-4490387961",
       "date_posted": "1 month ago",
       "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4503954006",
-      "title": "Data Engineer I",
-      "company": "American Express",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/data-engineer-i-at-american-express-4503954006",
-      "date_posted": "3 hours ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4502148705",
-      "title": "Associate Engineer – CAD AI/ML",
-      "company": "Qualcomm",
-      "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/associate-engineer-%E2%80%93-cad-ai-ml-at-qualcomm-4502148705",
-      "date_posted": "1 day ago",
-      "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
-    },
-    {
-      "job_id": "4494130057",
-      "title": "Full Stack Developer",
-      "company": "CRUX",
-      "location": "Chennai, Tamil Nadu, India",
-      "link": "https://in.linkedin.com/jobs/view/full-stack-developer-at-crux-4494130057",
-      "date_posted": "3 weeks ago",
-      "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
       "job_id": "4497643567",
@@ -569,27 +149,607 @@
       "link": "https://in.linkedin.com/jobs/view/junior-ai-engineer-at-luxoft-4497643567",
       "date_posted": "2 weeks ago",
       "search_location": "Chennai",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
-      "job_id": "4493872168",
-      "title": "Software Developer",
-      "company": "Cyient",
+      "job_id": "4306129257",
+      "title": "Python Developer",
+      "company": "91social",
       "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/software-developer-at-cyient-4493872168",
-      "date_posted": "3 weeks ago",
+      "link": "https://in.linkedin.com/jobs/view/python-developer-at-91social-4306129257",
+      "date_posted": "1 year ago",
       "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
     },
     {
-      "job_id": "4486857356",
-      "title": "Software Development Engineer 1-2",
-      "company": "WEX",
+      "job_id": "4480335109",
+      "title": "Python Developer",
+      "company": "Allime Tech Solutions",
+      "location": "Bangalore Urban, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/python-developer-at-allime-tech-solutions-4480335109",
+      "date_posted": "2 months ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4496696971",
+      "title": "Python Backend Developer",
+      "company": "Kavi India",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/python-backend-developer-at-kavi-india-4496696971",
+      "date_posted": "1 month ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4495195672",
+      "title": "Pytho Back-end Developer",
+      "company": "Kavi India",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/pytho-back-end-developer-at-kavi-india-4495195672",
+      "date_posted": "2 weeks ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4486909729",
+      "title": "Reactivate Your Career Program – Python Developer",
+      "company": "Citi",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/reactivate-your-career-program%E2%80%AF%E2%80%93-python-developer-at-citi-4486909729",
+      "date_posted": "3 weeks ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4479866024",
+      "title": "Custom Software Engineer",
+      "company": "Accenture in India",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4479866024",
+      "date_posted": "2 months ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4471219726",
+      "title": "Python Developer",
+      "company": "Idea Nuggets",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/python-developer-at-idea-nuggets-4471219726",
+      "date_posted": "2 months ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4501147353",
+      "title": "Python Developer",
+      "company": "HCLTech",
+      "location": "Bangalore Urban, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/python-developer-at-hcltech-4501147353",
+      "date_posted": "3 days ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4499971771",
+      "title": "Python/AWS Engineers",
+      "company": "algoleap",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/python-aws-engineers-at-algoleap-4499971771",
+      "date_posted": "4 days ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4306125300",
+      "title": "Python",
+      "company": "Detect Technologies",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/python-at-detect-technologies-4306125300",
+      "date_posted": "1 year ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4497374902",
+      "title": "Full Stack Developer",
+      "company": "Kumaran Systems",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/full-stack-developer-at-kumaran-systems-4497374902",
+      "date_posted": "2 weeks ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4489429163",
+      "title": "Python Full Stack Developer",
+      "company": "Compunet Connections",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/python-full-stack-developer-at-compunet-connections-4489429163",
+      "date_posted": "1 month ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4439046037",
+      "title": "Software Engineer - Backend",
+      "company": "Uplabh",
       "location": "Bengaluru, Karnataka, India",
-      "link": "https://in.linkedin.com/jobs/view/software-development-engineer-1-2-at-wex-4486857356",
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-backend-at-uplabh-4439046037",
+      "date_posted": "5 months ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4306132116",
+      "title": "Python /Django Developer",
+      "company": "Levelup11",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/python-django-developer-at-levelup11-4306132116",
+      "date_posted": "1 year ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4306125316",
+      "title": "Python Django Developer",
+      "company": "Tripvillas",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/python-django-developer-at-tripvillas-4306125316",
+      "date_posted": "1 year ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4372251644",
+      "title": "Full Stack Developer",
+      "company": "Mydbops",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/full-stack-developer-at-mydbops-4372251644",
+      "date_posted": "10 months ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4290659687",
+      "title": "Backend Developer",
+      "company": "Quoqo",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/backend-developer-at-quoqo-4290659687",
+      "date_posted": "1 year ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4483064020",
+      "title": "Full-stack Engineer",
+      "company": "Mako IT Lab",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/full-stack-engineer-at-mako-it-lab-4483064020",
+      "date_posted": "1 month ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4486908734",
+      "title": "Python Developer Assistant Vice President",
+      "company": "Citi",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/python-developer-assistant-vice-president-at-citi-4486908734",
+      "date_posted": "3 weeks ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4503051507",
+      "title": "Full Stack Software Engineer- Python",
+      "company": "SKaaS- Skills as a Service",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/full-stack-software-engineer-python-at-skaas-skills-as-a-service-4503051507",
+      "date_posted": "3 days ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4492159342",
+      "title": "AI Backend Engineer",
+      "company": "Entropik",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/ai-backend-engineer-at-entropik-4492159342",
+      "date_posted": "4 weeks ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4495467987",
+      "title": "Python Developer",
+      "company": "CSC",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/python-developer-at-csc-4495467987",
+      "date_posted": "2 weeks ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4495093580",
+      "title": "AI Application Developer",
+      "company": "Foodhub",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/ai-application-developer-at-foodhub-4495093580",
+      "date_posted": "3 weeks ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4448194055",
+      "title": "AI Engineer 2",
+      "company": "Tailored AI",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/ai-engineer-2-at-tailored-ai-4448194055",
+      "date_posted": "4 months ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4502093524",
+      "title": "Back End Developer",
+      "company": "HappieHire",
+      "location": "Greater Bengaluru Area",
+      "link": "https://in.linkedin.com/jobs/view/back-end-developer-at-happiehire-4502093524",
       "date_posted": "1 day ago",
       "search_location": "Bangalore",
-      "scraped_at": "2026-12-18 10:04:42"
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4441382853",
+      "title": "Backend Developer -Python",
+      "company": "JUARA IT SOLUTIONS",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/backend-developer-python-at-juara-it-solutions-4441382853",
+      "date_posted": "5 months ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4498419253",
+      "title": "Software Engineer",
+      "company": "Cognizant",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-at-cognizant-4498419253",
+      "date_posted": "1 week ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4502991764",
+      "title": "Java Springboot Microservices, Rest API Developer",
+      "company": "Infosys",
+      "location": "Bengaluru East, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/java-springboot-microservices-rest-api-developer-at-infosys-4502991764",
+      "date_posted": "11 hours ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4499088500",
+      "title": "Back End Developer",
+      "company": "Recro",
+      "location": "Bangalore Urban, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/back-end-developer-at-recro-4499088500",
+      "date_posted": "1 week ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4466507795",
+      "title": "SDE-3 (Backend Engineering)",
+      "company": "Osfin.ai",
+      "location": "Bengaluru East, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/sde-3-backend-engineering-at-osfin-ai-4466507795",
+      "date_posted": "3 months ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4474146384",
+      "title": "Backend Developer",
+      "company": "Comviva",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/backend-developer-at-comviva-4474146384",
+      "date_posted": "2 months ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4499272567",
+      "title": "Software Development Engineer, Backend (Java)",
+      "company": "Fox Corporation",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/software-development-engineer-backend-java-at-fox-corporation-4499272567",
+      "date_posted": "1 week ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4478536884",
+      "title": "Custom Software Engineer",
+      "company": "Accenture in India",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/custom-software-engineer-at-accenture-in-india-4478536884",
+      "date_posted": "2 months ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4503975428",
+      "title": "AWS Developer",
+      "company": "Applicantz",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/aws-developer-at-applicantz-4503975428",
+      "date_posted": "22 hours ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4485009464",
+      "title": "Python Developer ( AWS)",
+      "company": "Genpact",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/python-developer-aws-at-genpact-4485009464",
+      "date_posted": "4 days ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4488685637",
+      "title": "Data Engineer(Python/AWS/SQL)",
+      "company": "LSEG",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/data-engineer-python-aws-sql-at-lseg-4488685637",
+      "date_posted": "2 weeks ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4417747246",
+      "title": "AI Software Engineer (DevOps) - Bangalore, India",
+      "company": "Zimperium",
+      "location": "Bengaluru East, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/ai-software-engineer-devops-bangalore-india-at-zimperium-4417747246",
+      "date_posted": "7 months ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4487745822",
+      "title": "Python + AWS Cloud Native Engineer",
+      "company": "Visionet Systems Inc.",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/python-%2B-aws-cloud-native-engineer-at-visionet-systems-inc-4487745822",
+      "date_posted": "1 month ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4472119747",
+      "title": "Software Engineer (Infrastructure)",
+      "company": "Databricks",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-infrastructure-at-databricks-4472119747",
+      "date_posted": "2 weeks ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4501448793",
+      "title": "DevOps & Microservices Engineer",
+      "company": "Labcorp",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/devops-microservices-engineer-at-labcorp-4501448793",
+      "date_posted": "4 days ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4490604453",
+      "title": "Cloud Software Engineer",
+      "company": "Hewlett Packard Enterprise",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/cloud-software-engineer-at-hewlett-packard-enterprise-4490604453",
+      "date_posted": "1 month ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4502006573",
+      "title": "DE-Cloud API Integration Engineer-GDSN02",
+      "company": "EY",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/de-cloud-api-integration-engineer-gdsn02-at-ey-4502006573",
+      "date_posted": "1 day ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4499649381",
+      "title": "Software Engineer",
+      "company": "Ericsson",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-at-ericsson-4499649381",
+      "date_posted": "1 week ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4485352158",
+      "title": "Software Engineer - AI Platform",
+      "company": "DHL",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-ai-platform-at-dhl-4485352158",
+      "date_posted": "1 month ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4456167353",
+      "title": "Platform Engineer, AI Infrastructure",
+      "company": "Sarvam",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/platform-engineer-ai-infrastructure-at-sarvam-4456167353",
+      "date_posted": "4 months ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4500971118",
+      "title": "Python CI/CD & Release Engineer",
+      "company": "L&T Technology Services",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/python-ci-cd-release-engineer-at-l-t-technology-services-4500971118",
+      "date_posted": "5 days ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4363040473",
+      "title": "Python DevOps Engineer",
+      "company": "UST",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/python-devops-engineer-at-ust-4363040473",
+      "date_posted": "6 days ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4465510919",
+      "title": "DevOps Automation Engineer-Python Scripting",
+      "company": "ITC Infotech",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/devops-automation-engineer-python-scripting-at-itc-infotech-4465510919",
+      "date_posted": "1 week ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4487746192",
+      "title": "Software Engineer_DevOps(Python)",
+      "company": "Aptiv",
+      "location": "Bengaluru East, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-devops-python-at-aptiv-4487746192",
+      "date_posted": "3 weeks ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4503954006",
+      "title": "Data Engineer I",
+      "company": "American Express",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/data-engineer-i-at-american-express-4503954006",
+      "date_posted": "21 hours ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4490616145",
+      "title": "AIML Cloud Developer",
+      "company": "HPE Aruba Networking",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/aiml-cloud-developer-at-hpe-aruba-networking-4490616145",
+      "date_posted": "1 month ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4450239176",
+      "title": "Software Engineer",
+      "company": "Cognite",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-at-cognite-4450239176",
+      "date_posted": "4 days ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4502032720",
+      "title": "TOT- AI Build Associate",
+      "company": "PwC Acceleration Center India",
+      "location": "Bengaluru East, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/tot-ai-build-associate-at-pwc-acceleration-center-india-4502032720",
+      "date_posted": "1 day ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4479117360",
+      "title": "Software Engineer : AI",
+      "company": "Apple",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-ai-at-apple-4479117360",
+      "date_posted": "2 months ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4464856836",
+      "title": "Software Engineer I, Machine Learning",
+      "company": "Smart Data Solutions",
+      "location": "Sholinganallur, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-i-machine-learning-at-smart-data-solutions-4464856836",
+      "date_posted": "3 months ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4502064443",
+      "title": "AI/ML Computational Science Analyst",
+      "company": "Accenture in India",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/ai-ml-computational-science-analyst-at-accenture-in-india-4502064443",
+      "date_posted": "1 day ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4494942640",
+      "title": "Generative AI Engineer",
+      "company": "Recro",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/generative-ai-engineer-at-recro-4494942640",
+      "date_posted": "3 weeks ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4497197975",
+      "title": "Associate Engineer",
+      "company": "Qualcomm",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/associate-engineer-at-qualcomm-4497197975",
+      "date_posted": "2 weeks ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4500127371",
+      "title": "Forward Deployed Engineer",
+      "company": "Zoca",
+      "location": "Bengaluru, Karnataka, India",
+      "link": "https://in.linkedin.com/jobs/view/forward-deployed-engineer-at-zoca-4500127371",
+      "date_posted": "1 week ago",
+      "search_location": "Bangalore",
+      "scraped_at": "2026-12-19 09:42:40"
+    },
+    {
+      "job_id": "4474684488",
+      "title": "Software Engineer",
+      "company": "Mako IT Lab",
+      "location": "Chennai, Tamil Nadu, India",
+      "link": "https://in.linkedin.com/jobs/view/software-engineer-at-mako-it-lab-4474684488",
+      "date_posted": "2 months ago",
+      "search_location": "Chennai",
+      "scraped_at": "2026-12-19 09:42:40"
     }
   ]
 }
